@@ -1,0 +1,28 @@
+name: research
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  # core numerics
+  - numpy
+  - scipy
+  - sympy
+  - pandas
+  - numba
+  # plotting
+  - matplotlib
+  - seaborn
+  # Bayesian inference / sampling (dynesty is required by single_detector_gw_fast.ipynb)
+  - dynesty=3.0.0
+  - emcee
+  - corner
+  # data and astronomy
+  - h5py
+  - astropy
+  - scikit-learn
+  # Jupyter
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - nbformat
+  - tqdm
